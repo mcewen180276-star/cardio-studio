@@ -1,0 +1,1 @@
+{"name": "My Cardio Workout", "short_name": "My Cardio Workout", "start_url": "mini.html", "id": "mini.html", "scope": "./", "display": "standalone", "background_color": "#edf4f5", "theme_color": "#087e8b", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
